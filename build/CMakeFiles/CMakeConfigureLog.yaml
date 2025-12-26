@@ -1,0 +1,1865 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 6.8.0-1029-aws - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5e594/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5e594.dir/build.make CMakeFiles/cmTC_5e594.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA'
+        Building C object CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_5e594.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc79s7J4.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 38987c28e967c64056a6454abdef726e
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/'
+         as -v --64 -o CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o /tmp/cc79s7J4.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_5e594
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e594.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -o cmTC_5e594 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5e594' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5e594.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwmQqmI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_5e594 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5e594' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5e594.'
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5e594/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_5e594.dir/build.make CMakeFiles/cmTC_5e594.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Ap2KeA']
+        ignore line: [Building C object CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_5e594.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc79s7J4.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 38987c28e967c64056a6454abdef726e]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o /tmp/cc79s7J4.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_5e594]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e594.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -o cmTC_5e594 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5e594' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5e594.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccwmQqmI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_5e594 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccwmQqmI.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_5e594] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_5e594.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c3b4d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c3b4d.dir/build.make CMakeFiles/cmTC_c3b4d.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw'
+        Building CXX object CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3b4d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccluzZwv.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/13
+         /usr/include/x86_64-linux-gnu/c++/13
+         /usr/include/c++/13/backward
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: c81c05345ce537099dafd5580045814a
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/'
+         as -v --64 -o CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccluzZwv.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_c3b4d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3b4d.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c3b4d 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3b4d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3b4d.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPaIBaT.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c3b4d /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3b4d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3b4d.'
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/13]
+          add: [/usr/include/x86_64-linux-gnu/c++/13]
+          add: [/usr/include/c++/13/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/13] ==> [/usr/include/c++/13]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/13] ==> [/usr/include/x86_64-linux-gnu/c++/13]
+        collapse include dir [/usr/include/c++/13/backward] ==> [/usr/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/13;/usr/include/x86_64-linux-gnu/c++/13;/usr/include/c++/13/backward;/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c3b4d/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c3b4d.dir/build.make CMakeFiles/cmTC_c3b4d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-vli3aw']
+        ignore line: [Building CXX object CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3b4d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccluzZwv.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/13]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/13]
+        ignore line: [ /usr/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: c81c05345ce537099dafd5580045814a]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccluzZwv.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_c3b4d]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3b4d.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c3b4d ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3b4d' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3b4d.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPaIBaT.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c3b4d /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccPaIBaT.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_c3b4d] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_c3b4d.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/usr/local/lib/cmake/Crow/Findasio.cmake:17 (find_package)"
+      - "/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/usr/local/lib/cmake/Crow/CrowConfig.cmake:32 (find_dependency)"
+      - "CMakeLists.txt:9 (find_package)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/local/lib/cmake/Crow"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4bb1e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4bb1e.dir/build.make CMakeFiles/cmTC_4bb1e.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf'
+        Building C object CMakeFiles/cmTC_4bb1e.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_4bb1e.dir/src.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf/src.c
+        Linking C executable cmTC_4bb1e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4bb1e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4bb1e.dir/src.c.o -o cmTC_4bb1e 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-EsHqBf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "/usr/share/cmake-3.28/Modules/FindBZip2.cmake:93 (CHECK_SYMBOL_EXISTS)"
+      - "/usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/usr/lib/x86_64-linux-gnu/cmake/Arrow/ArrowConfig.cmake:109 (find_dependency)"
+      - "/usr/lib/x86_64-linux-gnu/cmake/Arrow/ArrowConfig.cmake:132 (arrow_find_dependencies)"
+      - "CMakeLists.txt:14 (find_package)"
+    checks:
+      - "Looking for BZ2_bzCompressInit"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/lib/x86_64-linux-gnu/cmake/Arrow"
+    buildResult:
+      variable: "BZIP2_NEED_PREFIX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6c77c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6c77c.dir/build.make CMakeFiles/cmTC_6c77c.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9'
+        Building C object CMakeFiles/cmTC_6c77c.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -o CMakeFiles/cmTC_6c77c.dir/CheckSymbolExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9/CheckSymbolExists.c
+        Linking C executable cmTC_6c77c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6c77c.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6c77c.dir/CheckSymbolExists.c.o -o cmTC_6c77c  /usr/lib/x86_64-linux-gnu/libbz2.so 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ggJ7n9'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "leveldb/CMakeLists.txt:38 (check_include_file)"
+    checks:
+      - "Looking for unistd.h"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_UNISTD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6c635/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6c635.dir/build.make CMakeFiles/cmTC_6c635.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm'
+        Building C object CMakeFiles/cmTC_6c635.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -std=c11 -o CMakeFiles/cmTC_6c635.dir/CheckIncludeFile.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm/CheckIncludeFile.c
+        Linking C executable cmTC_6c635
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6c635.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6c635.dir/CheckIncludeFile.c.o -o cmTC_6c635 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-N0xBxm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/CMakeLists.txt:41 (check_library_exists)"
+    checks:
+      - "Looking for crc32c_value in crc32c"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_CRC32C"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a4570/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a4570.dir/build.make CMakeFiles/cmTC_a4570.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP'
+        Building C object CMakeFiles/cmTC_a4570.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=crc32c_value -std=c11 -o CMakeFiles/cmTC_a4570.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP/CheckFunctionExists.c
+        Linking C executable cmTC_a4570
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a4570.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=crc32c_value CMakeFiles/cmTC_a4570.dir/CheckFunctionExists.c.o -o cmTC_a4570  -lcrc32c 
+        /usr/bin/ld: cannot find -lcrc32c: No such file or directory
+        collect2: error: ld returned 1 exit status
+        gmake[1]: *** [CMakeFiles/cmTC_a4570.dir/build.make:99: cmTC_a4570] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hDozQP'
+        gmake: *** [Makefile:127: cmTC_a4570/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/CMakeLists.txt:42 (check_library_exists)"
+    checks:
+      - "Looking for snappy_compress in snappy"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_SNAPPY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b96b5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b96b5.dir/build.make CMakeFiles/cmTC_b96b5.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr'
+        Building C object CMakeFiles/cmTC_b96b5.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=snappy_compress -std=c11 -o CMakeFiles/cmTC_b96b5.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr/CheckFunctionExists.c
+        Linking C executable cmTC_b96b5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b96b5.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=snappy_compress CMakeFiles/cmTC_b96b5.dir/CheckFunctionExists.c.o -o cmTC_b96b5  -lsnappy 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-VIekgr'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/CMakeLists.txt:43 (check_library_exists)"
+    checks:
+      - "Looking for zstd_compress in zstd"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_ZSTD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1ff2a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1ff2a.dir/build.make CMakeFiles/cmTC_1ff2a.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub'
+        Building C object CMakeFiles/cmTC_1ff2a.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=zstd_compress -std=c11 -o CMakeFiles/cmTC_1ff2a.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub/CheckFunctionExists.c
+        Linking C executable cmTC_1ff2a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1ff2a.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=zstd_compress CMakeFiles/cmTC_1ff2a.dir/CheckFunctionExists.c.o -o cmTC_1ff2a  -lzstd 
+        /usr/bin/ld: CMakeFiles/cmTC_1ff2a.dir/CheckFunctionExists.c.o: in function `main':
+        CheckFunctionExists.c:(.text+0x14): undefined reference to `zstd_compress'
+        collect2: error: ld returned 1 exit status
+        gmake[1]: *** [CMakeFiles/cmTC_1ff2a.dir/build.make:99: cmTC_1ff2a] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-NlQhub'
+        gmake: *** [Makefile:127: cmTC_1ff2a/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/CMakeLists.txt:44 (check_library_exists)"
+    checks:
+      - "Looking for malloc in tcmalloc"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_TCMALLOC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_95f51/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_95f51.dir/build.make CMakeFiles/cmTC_95f51.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2'
+        Building C object CMakeFiles/cmTC_95f51.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=malloc -std=c11 -o CMakeFiles/cmTC_95f51.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2/CheckFunctionExists.c
+        <command-line>: warning: conflicting types for built-in function ‘malloc’; expected ‘void *(long unsigned int)’ [-Wbuiltin-declaration-mismatch]
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2/CheckFunctionExists.c:7:3: note: in expansion of macro ‘CHECK_FUNCTION_EXISTS’
+            7 |   CHECK_FUNCTION_EXISTS(void);
+              |   ^~~~~~~~~~~~~~~~~~~~~
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2/CheckFunctionExists.c:1:1: note: ‘malloc’ is declared in header ‘<stdlib.h>’
+          +++ |+#include <stdlib.h>
+            1 | #ifdef CHECK_FUNCTION_EXISTS
+        Linking C executable cmTC_95f51
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_95f51.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=malloc CMakeFiles/cmTC_95f51.dir/CheckFunctionExists.c.o -o cmTC_95f51  -ltcmalloc 
+        /usr/bin/ld: cannot find -ltcmalloc: No such file or directory
+        collect2: error: ld returned 1 exit status
+        gmake[1]: *** [CMakeFiles/cmTC_95f51.dir/build.make:99: cmTC_95f51] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-xUHZP2'
+        gmake: *** [Makefile:127: cmTC_95f51/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSymbolExists.cmake:72 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "leveldb/CMakeLists.txt:52 (check_cxx_symbol_exists)"
+    checks:
+      - "Looking for fdatasync"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_FDATASYNC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d42ae/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d42ae.dir/build.make CMakeFiles/cmTC_d42ae.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K'
+        Building CXX object CMakeFiles/cmTC_d42ae.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++   -std=gnu++17 -o CMakeFiles/cmTC_d42ae.dir/CheckSymbolExists.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K/CheckSymbolExists.cxx
+        Linking CXX executable cmTC_d42ae
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d42ae.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_d42ae.dir/CheckSymbolExists.cxx.o -o cmTC_d42ae 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mtAi8K'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSymbolExists.cmake:72 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "leveldb/CMakeLists.txt:53 (check_cxx_symbol_exists)"
+    checks:
+      - "Looking for F_FULLFSYNC"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_FULLFSYNC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_247f4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_247f4.dir/build.make CMakeFiles/cmTC_247f4.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj'
+        Building CXX object CMakeFiles/cmTC_247f4.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++   -std=gnu++17 -o CMakeFiles/cmTC_247f4.dir/CheckSymbolExists.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj/CheckSymbolExists.cxx
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj/CheckSymbolExists.cxx: In function ‘int main(int, char**)’:
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj/CheckSymbolExists.cxx:8:19: error: ‘F_FULLFSYNC’ was not declared in this scope
+            8 |   return ((int*)(&F_FULLFSYNC))[argc];
+              |                   ^~~~~~~~~~~
+        gmake[1]: *** [CMakeFiles/cmTC_247f4.dir/build.make:78: CMakeFiles/cmTC_247f4.dir/CheckSymbolExists.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-4l9IEj'
+        gmake: *** [Makefile:127: cmTC_247f4/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSymbolExists.cmake:72 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "leveldb/CMakeLists.txt:54 (check_cxx_symbol_exists)"
+    checks:
+      - "Looking for O_CLOEXEC"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_O_CLOEXEC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6d16e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6d16e.dir/build.make CMakeFiles/cmTC_6d16e.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6'
+        Building CXX object CMakeFiles/cmTC_6d16e.dir/CheckSymbolExists.cxx.o
+        /usr/bin/c++   -std=gnu++17 -o CMakeFiles/cmTC_6d16e.dir/CheckSymbolExists.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6/CheckSymbolExists.cxx
+        Linking CXX executable cmTC_6d16e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6d16e.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_6d16e.dir/CheckSymbolExists.cxx.o -o cmTC_6d16e 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-9XMEl6'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/CMakeLists.txt:83 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CLANG_THREAD_SAFETY"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_CLANG_THREAD_SAFETY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f98bc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f98bc.dir/build.make CMakeFiles/cmTC_f98bc.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD'
+        Building CXX object CMakeFiles/cmTC_f98bc.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CLANG_THREAD_SAFETY  -fno-exceptions -fno-rtti  -std=gnu++17   -Wthread-safety -o CMakeFiles/cmTC_f98bc.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD/src.cxx
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        gmake[1]: *** [CMakeFiles/cmTC_f98bc.dir/build.make:78: CMakeFiles/cmTC_f98bc.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Va7DBD'
+        gmake: *** [Makefile:127: cmTC_f98bc/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/CMakeLists.txt:86 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test LEVELDB_HAVE_NO_MISSING_FIELD_INITIALIZERS"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "LEVELDB_HAVE_NO_MISSING_FIELD_INITIALIZERS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3c9ed/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3c9ed.dir/build.make CMakeFiles/cmTC_3c9ed.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw'
+        Building CXX object CMakeFiles/cmTC_3c9ed.dir/src.cxx.o
+        /usr/bin/c++ -DLEVELDB_HAVE_NO_MISSING_FIELD_INITIALIZERS  -fno-exceptions -fno-rtti  -std=gnu++17   -Wno-missing-field-initializers -o CMakeFiles/cmTC_3c9ed.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw/src.cxx
+        Linking CXX executable cmTC_3c9ed
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c9ed.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  CMakeFiles/cmTC_3c9ed.dir/src.cxx.o -o cmTC_3c9ed 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-LBiUSw'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "leveldb/CMakeLists.txt:92 (check_cxx_source_compiles)"
+    checks:
+      - "Performing Test HAVE_CXX17_HAS_INCLUDE"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_CXX17_HAS_INCLUDE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_71b39/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_71b39.dir/build.make CMakeFiles/cmTC_71b39.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT'
+        Building CXX object CMakeFiles/cmTC_71b39.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX17_HAS_INCLUDE  -fno-exceptions -fno-rtti  -std=gnu++17 -o CMakeFiles/cmTC_71b39.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT/src.cxx
+        Linking CXX executable cmTC_71b39
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71b39.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  CMakeFiles/cmTC_71b39.dir/src.cxx.o -o cmTC_71b39 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-zFpjgT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:125 (check_library_exists)"
+    checks:
+      - "Looking for shm_open in rt"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_LIB_RT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_47da2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_47da2.dir/build.make CMakeFiles/cmTC_47da2.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf'
+        Building C object CMakeFiles/cmTC_47da2.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -Wstrict-prototypes -DCHECK_FUNCTION_EXISTS=shm_open -std=c11 -o CMakeFiles/cmTC_47da2.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf/CheckFunctionExists.c
+        Linking C executable cmTC_47da2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_47da2.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wstrict-prototypes -DCHECK_FUNCTION_EXISTS=shm_open CMakeFiles/cmTC_47da2.dir/CheckFunctionExists.c.o -o cmTC_47da2  -lrt 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IVVaWf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:174 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WALL"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c315e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c315e.dir/build.make CMakeFiles/cmTC_c315e.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907'
+        Building CXX object CMakeFiles/cmTC_c315e.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WALL  -fno-exceptions -fno-rtti  -Wall -std=c++11   -Wall -o CMakeFiles/cmTC_c315e.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907/src.cxx
+        Linking CXX executable cmTC_c315e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c315e.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall CMakeFiles/cmTC_c315e.dir/src.cxx.o -o cmTC_c315e 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-KkD907'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:175 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WEXTRA"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_65c39/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_65c39.dir/build.make CMakeFiles/cmTC_65c39.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j'
+        Building CXX object CMakeFiles/cmTC_65c39.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WEXTRA  -fno-exceptions -fno-rtti  -Wall  -Wextra -std=c++11   -Wextra -o CMakeFiles/cmTC_65c39.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j/src.cxx
+        Linking CXX executable cmTC_65c39
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65c39.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra CMakeFiles/cmTC_65c39.dir/src.cxx.o -o cmTC_65c39 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-e97W1j'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:176 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHADOW"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_088aa/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_088aa.dir/build.make CMakeFiles/cmTC_088aa.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU'
+        Building CXX object CMakeFiles/cmTC_088aa.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHADOW  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow -std=c++11   -Wshadow -o CMakeFiles/cmTC_088aa.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU/src.cxx
+        Linking CXX executable cmTC_088aa
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_088aa.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow CMakeFiles/cmTC_088aa.dir/src.cxx.o -o cmTC_088aa 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-CrkFfU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:177 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WFLOAT_EQUAL"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WFLOAT_EQUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b2212/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b2212.dir/build.make CMakeFiles/cmTC_b2212.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX'
+        Building CXX object CMakeFiles/cmTC_b2212.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WFLOAT_EQUAL  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal -std=c++11   -Wfloat-equal -o CMakeFiles/cmTC_b2212.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX/src.cxx
+        Linking CXX executable cmTC_b2212
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b2212.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal CMakeFiles/cmTC_b2212.dir/src.cxx.o -o cmTC_b2212 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-2RoMMX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:179 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WERROR"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WERROR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_58102/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_58102.dir/build.make CMakeFiles/cmTC_58102.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V'
+        Building CXX object CMakeFiles/cmTC_58102.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WERROR  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror -std=c++11   -Werror -o CMakeFiles/cmTC_58102.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V/src.cxx
+        Linking CXX executable cmTC_58102
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_58102.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror CMakeFiles/cmTC_58102.dir/src.cxx.o -o cmTC_58102 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-pJJS6V'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:183 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f8193/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f8193.dir/build.make CMakeFiles/cmTC_f8193.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff'
+        Building CXX object CMakeFiles/cmTC_f8193.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSUGGEST_OVERRIDE  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override -std=c++11   -Wsuggest-override -o CMakeFiles/cmTC_f8193.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff/src.cxx
+        Linking CXX executable cmTC_f8193
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f8193.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override CMakeFiles/cmTC_f8193.dir/src.cxx.o -o cmTC_f8193 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-v5kHff'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:185 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3dab9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3dab9.dir/build.make CMakeFiles/cmTC_3dab9.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich'
+        Building CXX object CMakeFiles/cmTC_3dab9.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic -std=c++11   -pedantic -o CMakeFiles/cmTC_3dab9.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich/src.cxx
+        Linking CXX executable cmTC_3dab9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3dab9.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic CMakeFiles/cmTC_3dab9.dir/src.cxx.o -o cmTC_3dab9 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-mzqich'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:186 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7a81f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7a81f.dir/build.make CMakeFiles/cmTC_7a81f.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe'
+        Building CXX object CMakeFiles/cmTC_7a81f.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC_ERRORS  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors -std=c++11   -pedantic-errors -o CMakeFiles/cmTC_7a81f.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe/src.cxx
+        Linking CXX executable cmTC_7a81f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7a81f.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors CMakeFiles/cmTC_7a81f.dir/src.cxx.o -o cmTC_7a81f 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-IRb4Xe'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:187 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_850d5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_850d5.dir/build.make CMakeFiles/cmTC_850d5.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc'
+        Building CXX object CMakeFiles/cmTC_850d5.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHORTEN_64_TO_32  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32 -std=c++11   -Wshorten-64-to-32 -o CMakeFiles/cmTC_850d5.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc/src.cxx
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        c++: error: unrecognized command-line option '-Wshorten-64-to-32'
+        gmake[1]: *** [CMakeFiles/cmTC_850d5.dir/build.make:78: CMakeFiles/cmTC_850d5.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-3PJEIc'
+        gmake: *** [Makefile:127: cmTC_850d5/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:188 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_FSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f59cd/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f59cd.dir/build.make CMakeFiles/cmTC_f59cd.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6'
+        Building CXX object CMakeFiles/cmTC_f59cd.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_FSTRICT_ALIASING  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing -std=c++11   -fstrict-aliasing -o CMakeFiles/cmTC_f59cd.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6/src.cxx
+        Linking CXX executable cmTC_f59cd
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f59cd.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing CMakeFiles/cmTC_f59cd.dir/src.cxx.o -o cmTC_f59cd 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-00B5V6'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:191 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cbfa6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cbfa6.dir/build.make CMakeFiles/cmTC_cbfa6.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE'
+        Building CXX object CMakeFiles/cmTC_cbfa6.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations -std=c++11   -Wno-deprecated-declarations -o CMakeFiles/cmTC_cbfa6.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE/src.cxx
+        Linking CXX executable cmTC_cbfa6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cbfa6.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations CMakeFiles/cmTC_cbfa6.dir/src.cxx.o -o cmTC_cbfa6 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-UA4peE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:200 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7e0cf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7e0cf.dir/build.make CMakeFiles/cmTC_7e0cf.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C'
+        Building CXX object CMakeFiles/cmTC_7e0cf.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated -std=c++11   -Wno-deprecated -o CMakeFiles/cmTC_7e0cf.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C/src.cxx
+        Linking CXX executable cmTC_7e0cf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7e0cf.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated CMakeFiles/cmTC_7e0cf.dir/src.cxx.o -o cmTC_7e0cf 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-1abL3C'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:203 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_FNO_EXCEPTIONS"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_FNO_EXCEPTIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_06a9a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_06a9a.dir/build.make CMakeFiles/cmTC_06a9a.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi'
+        Building CXX object CMakeFiles/cmTC_06a9a.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_FNO_EXCEPTIONS  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions -std=c++11   -fno-exceptions -o CMakeFiles/cmTC_06a9a.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi/src.cxx
+        Linking CXX executable cmTC_06a9a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_06a9a.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions CMakeFiles/cmTC_06a9a.dir/src.cxx.o -o cmTC_06a9a 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-ZtdXPi'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:208 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5b697/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5b697.dir/build.make CMakeFiles/cmTC_5b697.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd'
+        Building CXX object CMakeFiles/cmTC_5b697.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSTRICT_ALIASING  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing -std=c++11   -Wstrict-aliasing -o CMakeFiles/cmTC_5b697.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd/src.cxx
+        Linking CXX executable cmTC_5b697
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5b697.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing CMakeFiles/cmTC_5b697.dir/src.cxx.o -o cmTC_5b697 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-PTcKEd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:213 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WD654"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WD654"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_21472/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_21472.dir/build.make CMakeFiles/cmTC_21472.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB'
+        Building CXX object CMakeFiles/cmTC_21472.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WD654  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -wd654 -std=c++11   -wd654 -o CMakeFiles/cmTC_21472.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB/src.cxx
+        c++: error: unrecognized command-line option '-wd654'
+        c++: error: unrecognized command-line option '-wd654'
+        gmake[1]: *** [CMakeFiles/cmTC_21472.dir/build.make:78: CMakeFiles/cmTC_21472.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-WpcjoB'
+        gmake: *** [Makefile:127: cmTC_21472/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:214 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WTHREAD_SAFETY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_53364/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_53364.dir/build.make CMakeFiles/cmTC_53364.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2'
+        Building CXX object CMakeFiles/cmTC_53364.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WTHREAD_SAFETY  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -Wthread-safety -std=c++11   -Wthread-safety -o CMakeFiles/cmTC_53364.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2/src.cxx
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        c++: error: unrecognized command-line option '-Wthread-safety'
+        gmake[1]: *** [CMakeFiles/cmTC_53364.dir/build.make:78: CMakeFiles/cmTC_53364.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-hezXr2'
+        gmake: *** [Makefile:127: cmTC_53364/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "leveldb/third_party/benchmark/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:265 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_COVERAGE"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "HAVE_CXX_FLAG_COVERAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0b9b0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0b9b0.dir/build.make CMakeFiles/cmTC_0b9b0.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y'
+        Building CXX object CMakeFiles/cmTC_0b9b0.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_COVERAGE  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  --coverage -std=c++11   --coverage -o CMakeFiles/cmTC_0b9b0.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y/src.cxx
+        Linking CXX executable cmTC_0b9b0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0b9b0.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  --coverage CMakeFiles/cmTC_0b9b0.dir/src.cxx.o -o cmTC_0b9b0 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-TJwi5Y'
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "leveldb/third_party/benchmark/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:294 (cxx_feature_check)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_35804/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_35804.dir/build.make CMakeFiles/cmTC_35804.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_35804.dir/std_regex.cpp.o
+        /usr/bin/c++   -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_35804.dir/std_regex.cpp.o -c /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/std_regex.cpp
+        Linking CXX executable cmTC_35804
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_35804.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  CMakeFiles/cmTC_35804.dir/std_regex.cpp.o -o cmTC_35804 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "leveldb/third_party/benchmark/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:295 (cxx_feature_check)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_GNU_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_80d17/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_80d17.dir/build.make CMakeFiles/cmTC_80d17.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_80d17.dir/gnu_posix_regex.cpp.o
+        /usr/bin/c++   -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_80d17.dir/gnu_posix_regex.cpp.o -c /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/gnu_posix_regex.cpp
+        /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/gnu_posix_regex.cpp:1:10: fatal error: gnuregex.h: No such file or directory
+            1 | #include <gnuregex.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_80d17.dir/build.make:78: CMakeFiles/cmTC_80d17.dir/gnu_posix_regex.cpp.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        gmake: *** [Makefile:127: cmTC_80d17/fast] Error 2
+        
+      exitCode: 2
+    runResult:
+      variable: "RUN_HAVE_GNU_POSIX_REGEX"
+      cached: true
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "leveldb/third_party/benchmark/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:296 (cxx_feature_check)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8df4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e8df4.dir/build.make CMakeFiles/cmTC_e8df4.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_e8df4.dir/posix_regex.cpp.o
+        /usr/bin/c++   -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_e8df4.dir/posix_regex.cpp.o -c /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/posix_regex.cpp
+        Linking CXX executable cmTC_e8df4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8df4.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  CMakeFiles/cmTC_e8df4.dir/posix_regex.cpp.o -o cmTC_e8df4 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "leveldb/third_party/benchmark/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:305 (cxx_feature_check)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f2806/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f2806.dir/build.make CMakeFiles/cmTC_f2806.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_f2806.dir/steady_clock.cpp.o
+        /usr/bin/c++   -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_f2806.dir/steady_clock.cpp.o -c /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/steady_clock.cpp
+        Linking CXX executable cmTC_f2806
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f2806.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  CMakeFiles/cmTC_f2806.dir/steady_clock.cpp.o -o cmTC_f2806 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "leveldb/third_party/benchmark/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "leveldb/third_party/benchmark/CMakeLists.txt:309 (cxx_feature_check)"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/Modules;/home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake"
+    buildResult:
+      variable: "COMPILE_HAVE_PTHREAD_AFFINITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ed386/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ed386.dir/build.make CMakeFiles/cmTC_ed386.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        Building CXX object CMakeFiles/cmTC_ed386.dir/pthread_affinity.cpp.o
+        /usr/bin/c++   -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  -std=c++11 -o CMakeFiles/cmTC_ed386.dir/pthread_affinity.cpp.o -c /home/ubuntu/Cloud-Native-Database-back-clean/leveldb/third_party/benchmark/cmake/pthread_affinity.cpp
+        Linking CXX executable cmTC_ed386
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ed386.dir/link.txt --verbose=1
+        /usr/bin/c++  -fno-exceptions -fno-rtti  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -fno-exceptions  -Wstrict-aliasing  CMakeFiles/cmTC_ed386.dir/pthread_affinity.cpp.o -o cmTC_ed386 
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeTmp'
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_PTHREAD_AFFINITY"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "leveldb/CMakeLists.txt:444 (check_library_exists)"
+    checks:
+      - "Looking for sqlite3_open in sqlite3"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_SQLITE3"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8e192/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8e192.dir/build.make CMakeFiles/cmTC_8e192.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk'
+        Building C object CMakeFiles/cmTC_8e192.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -Wstrict-prototypes -DCHECK_FUNCTION_EXISTS=sqlite3_open -std=c11 -o CMakeFiles/cmTC_8e192.dir/CheckFunctionExists.c.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk/CheckFunctionExists.c
+        Linking C executable cmTC_8e192
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8e192.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wstrict-prototypes -DCHECK_FUNCTION_EXISTS=sqlite3_open CMakeFiles/cmTC_8e192.dir/CheckFunctionExists.c.o -o cmTC_8e192  -lsqlite3 
+        /usr/bin/ld: cannot find -lsqlite3: No such file or directory
+        collect2: error: ld returned 1 exit status
+        gmake[1]: *** [CMakeFiles/cmTC_8e192.dir/build.make:99: cmTC_8e192] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-Sgssyk'
+        gmake: *** [Makefile:127: cmTC_8e192/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "leveldb/CMakeLists.txt:455 (check_cxx_source_compiles)"
+    checks:
+      - "Performing Test HAVE_KYOTOCABINET"
+    directories:
+      source: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF"
+      binary: "/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -fno-exceptions -fno-rtti"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/lib/cmake;/usr/local/lib/cmake;/usr/lib/cmake;//lib/cmake;/usr/lib/cmake;/usr/local/lib/cmake;/usr/X11R6/lib/cmake;/usr/pkg/lib/cmake;/opt/lib/cmake;/usr/local/lib/s2n/cmake/modules;/usr/local/lib/cmake/aws-c-common/modules"
+    buildResult:
+      variable: "HAVE_KYOTOCABINET"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8d018/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8d018.dir/build.make CMakeFiles/cmTC_8d018.dir/build
+        gmake[1]: Entering directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF'
+        Building CXX object CMakeFiles/cmTC_8d018.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_KYOTOCABINET  -fno-exceptions -fno-rtti  -std=gnu++17 -o CMakeFiles/cmTC_8d018.dir/src.cxx.o -c /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF/src.cxx
+        /home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF/src.cxx:2:10: fatal error: kcpolydb.h: No such file or directory
+            2 | #include <kcpolydb.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_8d018.dir/build.make:78: CMakeFiles/cmTC_8d018.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/ubuntu/Cloud-Native-Database-back-clean/build/CMakeFiles/CMakeScratch/TryCompile-fSYHJF'
+        gmake: *** [Makefile:127: cmTC_8d018/fast] Error 2
+        
+      exitCode: 2
+...
